@@ -1,0 +1,79 @@
+{
+  "Name": "AI Limits",
+  "Description": "Show AI token usage and remaining 5-hour / weekly limits on your Stream Deck.",
+  "Category": "AI Limits",
+  "kr.co.postgresql.ai-limits.codex.key": {
+    "Name": "Codex Limits",
+    "Tooltip": "Show OpenAI Codex token usage and remaining 5-hour / weekly limits on a Stream Deck key"
+  },
+  "kr.co.postgresql.ai-limits.codex.dial": {
+    "Name": "Codex Limits Dial",
+    "Tooltip": "Show OpenAI Codex token usage and remaining limits on the Stream Deck+ touch strip",
+    "Encoder": {
+      "TriggerDescription": {
+        "Rotate": "Change Accent Color",
+        "Push": "Refresh & Next Style",
+        "Touch": "Next Style"
+      }
+    }
+  },
+  "kr.co.postgresql.ai-limits.claude.key": {
+    "Name": "Claude Limits",
+    "Tooltip": "Show Anthropic Claude remaining 5-hour / weekly limits on a Stream Deck key"
+  },
+  "kr.co.postgresql.ai-limits.claude.dial": {
+    "Name": "Claude Limits Dial",
+    "Tooltip": "Show Anthropic Claude remaining limits on the Stream Deck+ touch strip",
+    "Encoder": {
+      "TriggerDescription": {
+        "Rotate": "Change Accent Color",
+        "Push": "Refresh & Next Style",
+        "Touch": "Next Style"
+      }
+    }
+  },
+  "kr.co.postgresql.ai-limits.antigravity.key": {
+    "Name": "Antigravity Limits",
+    "Tooltip": "Show Google Antigravity per-model quota (remaining %) on a Stream Deck key"
+  },
+  "kr.co.postgresql.ai-limits.antigravity.dial": {
+    "Name": "Antigravity Limits Dial",
+    "Tooltip": "Show Google Antigravity per-model quota on the Stream Deck+ touch strip",
+    "Encoder": {
+      "TriggerDescription": {
+        "Rotate": "Change Model",
+        "Push": "Change Accent Color",
+        "Touch": "Change Accent Color"
+      }
+    }
+  },
+  "Localization": {
+    "METRIC": "Display",
+    "METRIC_REMAINING": "Remaining",
+    "METRIC_USED": "Used",
+    "WINDOW": "Window",
+    "WINDOW_AUTO": "Auto",
+    "WINDOW_5H": "5 Hour",
+    "WINDOW_WEEKLY": "Weekly",
+    "STYLE": "Style",
+    "STYLE_RING": "Ring",
+    "STYLE_VERTICAL": "Vertical",
+    "STYLE_HORIZONTAL": "Horizontal",
+    "ACCENT": "Accent",
+    "SHOW_RESET": "Show reset timer",
+    "SHOW_TOKENS": "Show token total",
+    "CODEX_HOME": "Codex Home (optional)",
+    "CODEX_HOME_HINT": "Leave blank to use the default ~/.codex. Usage is read locally from Codex CLI session logs — nothing is uploaded.",
+    "CLAUDE_HINT": "Reads your Claude Code sign-in token locally and queries Anthropic's usage endpoint — the same data as /usage. Sign in with Claude Code first.",
+    "ANTIGRAVITY_HINT": "Shows one model's quota at a time — press the key (or push/rotate the dial) to step through your models. Reads the same data as agy /usage from the local Antigravity language server (localhost only). Keep the Antigravity IDE or agy running.",
+    "TIP_STYLE_COLOR": "💡 Tip: Press to change style, long press/rotate for color.",
+    "TIP_ANTIGRAVITY": "💡 Tip: Press/rotate to change model, long press for color.",
+    "REQ_CODEX": "✅ Requirement: The OpenAI Codex CLI installed and used at least once (reads ~/.codex session logs).",
+    "REQ_CLAUDE": "✅ Requirement: Signed in to Claude Code (uses its stored login to read usage, read-only).",
+    "REQ_ANTIGRAVITY": "✅ Requirement: Logged into agy or the IDE at least once (uses the stored login to fetch quota, even when closed).",
+    "TIP_STYLE_COLOR_KEY": "💡 Tip: Short press to change style, long press to change accent color.",
+    "TIP_STYLE_COLOR_DIAL": "💡 Tip: Push/touch to change style, rotate to change accent color.",
+    "TIP_ANTIGRAVITY_KEY": "💡 Tip: Short press to cycle models, long press to change accent color.",
+    "TIP_ANTIGRAVITY_DIAL": "💡 Tip: Rotate to cycle models, push/touch to change accent color."
+  }
+}

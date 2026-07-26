@@ -1,0 +1,122 @@
+{
+  "Actions": [
+    {
+      "Icon": "imgs/action-icon-claude.svg",
+      "Name": "Claude Limits",
+      "States": [
+        {
+          "Image": "imgs/action-icon-claude.svg",
+          "TitleAlignment": "bottom",
+          "FontSize": "9"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Show Anthropic Claude remaining 5-hour / weekly limits & token usage countdown on a key",
+      "UUID": "com.soomfon.ailimits.claude.key",
+      "PropertyInspectorPath": "ui/claude-pi.html",
+      "Controllers": ["Keypad", "Knob", "SecondaryScreen", "Information"]
+    },
+    {
+      "Icon": "imgs/action-icon-claude-dial.svg",
+      "Name": "Claude Limits Dial",
+      "States": [
+        {
+          "Image": "imgs/action-icon-claude-dial.svg"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Show Anthropic Claude remaining limits & token usage on touch strip and knob",
+      "UUID": "com.soomfon.ailimits.claude.dial",
+      "PropertyInspectorPath": "ui/claude-pi.html",
+      "Controllers": ["Knob", "SecondaryScreen", "Information"]
+    },
+    {
+      "Icon": "imgs/action-icon-antigravity.svg",
+      "Name": "Google Antigravity Limits",
+      "States": [
+        {
+          "Image": "imgs/action-icon-antigravity.svg",
+          "TitleAlignment": "bottom",
+          "FontSize": "9"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Show Google Antigravity & AGY IDE model limits, prompt quota, and rate limits on a key",
+      "UUID": "com.soomfon.ailimits.antigravity.key",
+      "PropertyInspectorPath": "ui/antigravity-pi.html",
+      "Controllers": ["Keypad", "Knob", "SecondaryScreen", "Information"]
+    },
+    {
+      "Icon": "imgs/action-icon-antigravity-dial.svg",
+      "Name": "Google Antigravity Limits Dial",
+      "States": [
+        {
+          "Image": "imgs/action-icon-antigravity-dial.svg"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Show Google Antigravity & AGY IDE model limits and prompt quota on touch strip and knob",
+      "UUID": "com.soomfon.ailimits.antigravity.dial",
+      "PropertyInspectorPath": "ui/antigravity-pi.html",
+      "Controllers": ["Knob", "SecondaryScreen", "Information"]
+    },
+    {
+      "Icon": "imgs/action-icon-codex.svg",
+      "Name": "Codex / ChatGPT Limits",
+      "States": [
+        {
+          "Image": "imgs/action-icon-codex.svg",
+          "TitleAlignment": "bottom",
+          "FontSize": "9"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Show OpenAI Codex / ChatGPT token usage and 5-hour reset window on a key",
+      "UUID": "com.soomfon.ailimits.codex.key",
+      "PropertyInspectorPath": "ui/codex-pi.html",
+      "Controllers": ["Keypad", "Knob", "SecondaryScreen", "Information"]
+    },
+    {
+      "Icon": "imgs/action-icon-codex-dial.svg",
+      "Name": "Codex / ChatGPT Limits Dial",
+      "States": [
+        {
+          "Image": "imgs/action-icon-codex-dial.svg"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Show OpenAI Codex / ChatGPT token usage and remaining limits on touch strip and knob",
+      "UUID": "com.soomfon.ailimits.codex.dial",
+      "PropertyInspectorPath": "ui/codex-pi.html",
+      "Controllers": ["Knob", "SecondaryScreen", "Information"]
+    }
+  ],
+  "Author": "bwcon",
+  "Category": "AI Limits",
+  "CategoryIcon": "imgs/category-icon.svg",
+  "CodePath": "bin/plugin.cjs",
+  "CodePathWin": "bin/plugin.cjs",
+  "CodePathMac": "bin/plugin.cjs",
+  "Description": "Show real-time AI token usage, prompt quotas, and remaining 5-hour / weekly limits for Claude, Antigravity, and Codex on your Stream Controller.",
+  "Icon": "imgs/plugin-icon.png",
+  "Name": "AI Limits",
+  "OS": [
+    {
+      "MinimumVersion": "10",
+      "Platform": "windows"
+    },
+    {
+      "MinimumVersion": "10.11",
+      "Platform": "mac"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "2.0"
+  },
+  "Nodejs": {
+    "Version": "20"
+  },
+  "URL": "https://github.com/bwcon/ai-limits-soomfon-streamdock-plugin",
+  "Version": "1.0.0",
+  "UUID": "com.soomfon.ailimits"
+}

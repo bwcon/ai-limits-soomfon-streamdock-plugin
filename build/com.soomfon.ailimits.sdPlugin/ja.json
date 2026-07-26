@@ -1,0 +1,75 @@
+{
+  "Name": "AI Limits",
+  "Description": "Show AI token usage and remaining 5-hour / weekly limits on your Stream Deck.",
+  "Category": "AI Limits",
+  "kr.co.postgresql.ai-limits.codex.key": {
+    "Name": "Codex Limits",
+    "Tooltip": "Show OpenAI Codex token usage and remaining 5-hour / weekly limits on a Stream Deck key"
+  },
+  "kr.co.postgresql.ai-limits.codex.dial": {
+    "Name": "Codex Limits Dial",
+    "Tooltip": "Show OpenAI Codex token usage and remaining limits on the Stream Deck+ touch strip",
+    "Encoder": {
+      "TriggerDescription": {
+        "Rotate": "アクセントカラーを変更",
+        "Push": "更新して次のスタイル",
+        "Touch": "次のスタイル"
+      }
+    }
+  },
+  "kr.co.postgresql.ai-limits.claude.key": {
+    "Name": "Claude Limits",
+    "Tooltip": "Show Anthropic Claude remaining 5-hour / weekly limits on a Stream Deck key"
+  },
+  "kr.co.postgresql.ai-limits.claude.dial": {
+    "Name": "Claude Limits Dial",
+    "Tooltip": "Show Anthropic Claude remaining limits on the Stream Deck+ touch strip",
+    "Encoder": {
+      "TriggerDescription": {
+        "Rotate": "アクセントカラーを変更",
+        "Push": "更新して次のスタイル",
+        "Touch": "次のスタイル"
+      }
+    }
+  },
+  "kr.co.postgresql.ai-limits.antigravity.key": {
+    "Name": "Antigravity Limits",
+    "Tooltip": "Show Google Antigravity per-model quota (remaining %) on a Stream Deck key"
+  },
+  "kr.co.postgresql.ai-limits.antigravity.dial": {
+    "Name": "Antigravity Limits Dial",
+    "Tooltip": "Show Google Antigravity per-model quota on the Stream Deck+ touch strip",
+    "Encoder": {
+      "TriggerDescription": {
+        "Rotate": "前 / 次のモデル",
+        "Push": "アクセントカラーを変更",
+        "Touch": "アクセントカラーを変更"
+      }
+    }
+  },
+  "Localization": {
+    "METRIC": "表示",
+    "METRIC_REMAINING": "残量",
+    "METRIC_USED": "使用量",
+    "WINDOW": "Window",
+    "WINDOW_AUTO": "Auto",
+    "WINDOW_5H": "5 Hour",
+    "WINDOW_WEEKLY": "Weekly",
+    "ACCENT": "Accent",
+    "SHOW_RESET": "Show reset timer",
+    "SHOW_TOKENS": "Show token total",
+    "CODEX_HOME": "Codex Home (optional)",
+    "CODEX_HOME_HINT": "Leave blank to use the default ~/.codex. Usage is read locally from Codex CLI session logs — nothing is uploaded.",
+    "CLAUDE_HINT": "Reads your Claude Code sign-in token locally and queries Anthropic's usage endpoint — the same data as /usage. Sign in with Claude Code first.",
+    "ANTIGRAVITY_HINT": "Shows one model's quota at a time — press the key (or push/rotate the dial) to step through your models. Reads the same data as agy /usage from the local Antigravity language server (localhost only). Keep the Antigravity IDE or agy running.",
+    "TIP_STYLE_COLOR": "💡 ヒント：短押しでスタイルを変更、長押しでアクセントカラーを変更します。",
+    "TIP_ANTIGRAVITY": "💡 ヒント：短押しでモデルを切り替え、長押しでアクセントカラーを変更します。",
+    "STYLE": "スタイル",
+    "STYLE_RING": "リング",
+    "STYLE_VERTICAL": "縦",
+    "STYLE_HORIZONTAL": "横",
+    "REQ_CODEX": "✅ 要件：OpenAI Codex CLIがインストールされており、少なくとも1回使用されていること（~/.codexセッションログを読み取ります）。",
+    "REQ_CLAUDE": "✅ 要件：Claude Codeにサインイン済みであること（保存されたログインを使用して読み取り専用で使用量を取得します）。",
+    "REQ_ANTIGRAVITY": "✅ 要件：agyまたはIDEに少なくとも1回サインインしていること（終了していても保存されたログインを使用します）。"
+  }
+}

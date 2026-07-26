@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Codex Usage Property Inspector</title>
+  <link rel="stylesheet" href="ai-limits-pi.css?v=codex-2" />
+</head>
+<body>
+  <div class="sdpi-wrapper" id="pi-wrapper">
+    <!-- Style Selection (replaces Window Selection) -->
+    <section class="pi-section">
+      <div class="section-label" data-i18n-content="STYLE">Style</div>
+      <div class="segmented" id="style-mode">
+        <button type="button" data-value="ring" data-i18n-content="STYLE_RING">Ring</button>
+        <button type="button" data-value="vertical" data-i18n-content="STYLE_VERTICAL">Vertical</button>
+        <button type="button" data-value="horizontal" data-i18n-content="STYLE_HORIZONTAL">Horizontal</button>
+      </div>
+    </section>
+
+    <section class="pi-section">
+      <div class="section-label" data-i18n-content="METRIC">Display</div>
+      <div class="segmented" id="metric-mode">
+        <button type="button" data-value="remaining" data-i18n-content="METRIC_REMAINING">Remaining</button>
+        <button type="button" data-value="used" data-i18n-content="METRIC_USED">Used</button>
+      </div>
+    </section>
+
+    <section class="pi-section">
+      <div class="section-label" data-i18n-content="ACCENT">Accent</div>
+      <div class="palette-container">
+        <button class="nav-btn prev" id="palette-prev" type="button">
+          <svg width="6" height="10" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 1L1 5L5 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="palette-row" id="palette-row"></div>
+        <button class="nav-btn next" id="palette-next" type="button">
+          <svg width="6" height="10" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 1L5 5L1 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <div class="pi-section" style="margin-top: 4px;">
+      <div class="hint" data-i18n-content="REQ_CODEX"></div>
+      <div class="hint" style="margin-top: 8px;" data-i18n-content="TIP_STYLE_COLOR"></div>
+    </div>
+  </div>
+
+  <script src="common-pi-components.js?v=codex-2"></script>
+  <script src="codex-pi.js?v=codex-2"></script>
+</body>
+</html>

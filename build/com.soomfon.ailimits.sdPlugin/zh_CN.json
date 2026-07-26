@@ -1,0 +1,75 @@
+{
+  "Name": "AI Limits",
+  "Description": "Show AI token usage and remaining 5-hour / weekly limits on your Stream Deck.",
+  "Category": "AI Limits",
+  "kr.co.postgresql.ai-limits.codex.key": {
+    "Name": "Codex Limits",
+    "Tooltip": "Show OpenAI Codex token usage and remaining 5-hour / weekly limits on a Stream Deck key"
+  },
+  "kr.co.postgresql.ai-limits.codex.dial": {
+    "Name": "Codex Limits Dial",
+    "Tooltip": "Show OpenAI Codex token usage and remaining limits on the Stream Deck+ touch strip",
+    "Encoder": {
+      "TriggerDescription": {
+        "Rotate": "更改强调色",
+        "Push": "刷新并切换样式",
+        "Touch": "切换样式"
+      }
+    }
+  },
+  "kr.co.postgresql.ai-limits.claude.key": {
+    "Name": "Claude Limits",
+    "Tooltip": "Show Anthropic Claude remaining 5-hour / weekly limits on a Stream Deck key"
+  },
+  "kr.co.postgresql.ai-limits.claude.dial": {
+    "Name": "Claude Limits Dial",
+    "Tooltip": "Show Anthropic Claude remaining limits on the Stream Deck+ touch strip",
+    "Encoder": {
+      "TriggerDescription": {
+        "Rotate": "更改强调色",
+        "Push": "刷新并切换样式",
+        "Touch": "切换样式"
+      }
+    }
+  },
+  "kr.co.postgresql.ai-limits.antigravity.key": {
+    "Name": "Antigravity Limits",
+    "Tooltip": "Show Google Antigravity per-model quota (remaining %) on a Stream Deck key"
+  },
+  "kr.co.postgresql.ai-limits.antigravity.dial": {
+    "Name": "Antigravity Limits Dial",
+    "Tooltip": "Show Google Antigravity per-model quota on the Stream Deck+ touch strip",
+    "Encoder": {
+      "TriggerDescription": {
+        "Rotate": "上一个 / 下一个模型",
+        "Push": "更改强调色",
+        "Touch": "更改强调色"
+      }
+    }
+  },
+  "Localization": {
+    "METRIC": "显示",
+    "METRIC_REMAINING": "剩余",
+    "METRIC_USED": "已用",
+    "WINDOW": "Window",
+    "WINDOW_AUTO": "Auto",
+    "WINDOW_5H": "5 Hour",
+    "WINDOW_WEEKLY": "Weekly",
+    "ACCENT": "Accent",
+    "SHOW_RESET": "Show reset timer",
+    "SHOW_TOKENS": "Show token total",
+    "CODEX_HOME": "Codex Home (optional)",
+    "CODEX_HOME_HINT": "Leave blank to use the default ~/.codex. Usage is read locally from Codex CLI session logs — nothing is uploaded.",
+    "CLAUDE_HINT": "Reads your Claude Code sign-in token locally and queries Anthropic's usage endpoint — the same data as /usage. Sign in with Claude Code first.",
+    "ANTIGRAVITY_HINT": "Shows one model's quota at a time — press the key (or push/rotate the dial) to step through your models. Reads the same data as agy /usage from the local Antigravity language server (localhost only). Keep the Antigravity IDE or agy running.",
+    "TIP_STYLE_COLOR": "💡 提示：短按更改样式，长按更改强调色。",
+    "TIP_ANTIGRAVITY": "💡 提示：短按切换模型，长按更改强调色。",
+    "STYLE": "样式",
+    "STYLE_RING": "环形",
+    "STYLE_VERTICAL": "垂直",
+    "STYLE_HORIZONTAL": "水平",
+    "REQ_CODEX": "✅ 要求：已安装 OpenAI Codex CLI 并至少使用过一次（读取 ~/.codex 会话日志）。",
+    "REQ_CLAUDE": "✅ 要求：已登录 Claude Code（使用其保存的登录凭据以只读方式获取使用量）。",
+    "REQ_ANTIGRAVITY": "✅ 要求：至少登录过一次 agy 或 IDE（即使关闭也会使用保存的凭据获取配额）。"
+  }
+}

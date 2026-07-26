@@ -1,0 +1,22 @@
+<svg width="48" height="48" viewBox="12 12 264 264" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Solid Arc (from 7 o'clock clockwise to 4 o'clock) -->
+  <path d="M 88 241 A 112 112 0 1 1 241 200" 
+        stroke="#E8E8E8" stroke-width="26" stroke-linecap="round" fill="none" />
+
+  <!-- Dots -->
+  <circle cx="223.2" cy="223.2" r="13" fill="#E8E8E8" />
+  <circle cx="200.0" cy="241.0" r="13" fill="#E8E8E8" />
+  <circle cx="173.0" cy="252.2" r="13" fill="#E8E8E8" />
+
+  <!-- "AI" Text -->
+  <text x="144" y="152" 
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
+        font-weight="800" font-size="96" fill="#E8E8E8" stroke="#E8E8E8" stroke-width="4"
+        text-anchor="middle" letter-spacing="-2">AI</text>
+
+  <!-- "LIMITS" Text -->
+  <text x="144" y="200" 
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
+        font-weight="700" font-size="32" fill="#E8E8E8" stroke="#E8E8E8" stroke-width="2"
+        text-anchor="middle" letter-spacing="4">LIMITS</text>
+</svg>
